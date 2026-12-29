@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><style id="qw-theme">:root {
+  --contextual-navbar-foreground-color: #000000 !important;
+  --connection-foreground-color: #FFFFFF !important;
+  --automation-foreground-color: #FFFFFF !important;
+  --global-navbar-background-color: #F3F3F7 !important;
+  --accent-foreground-color: #FFFFFF !important;
+  --primary-foreground-color: #000000 !important;
+  --measure-foreground-color: #CB7600 !important;
+  --dimension-foreground-color: #1B84BF !important;
+  --warning-background-color: #FF9800 !important;
+  --warning-foreground-color: #000000 !important;
+  --success-background-color: #27700E !important;
+  --info-foreground-color: #FFFFFF !important;
+  --secondary-foreground-color: #000000 !important;
+  --info-background-color: #2196F3 !important;
+  --measure-background-color: #FFF8EF !important;
+  --contextual-navbar-background-color: #FFFFFF !important;
+  --accent-background-color: #4200DB !important;
+  --visualization-background-color: #6842FF !important;
+  --connection-background-color: #FF4B14 !important;
+  --secondary-background-color: #F9F9FB !important;
+  --danger-background-color: #C82745 !important;
+  --automation-background-color: #D600BA !important;
+  --success-foreground-color: #FFFFFF !important;
+  --danger-foreground-color: #FFFFFF !important;
+  --dimension-background-color: #EEF8FF !important;
+  --insight-foreground-color: #FFFFFF !important;
+  --primary-background-color: #FFFFFF !important;
+  --insight-background-color: #78008A !important;
+  --visualization-foreground-color: #FFFFFF !important;
+  --global-navbar-foreground-color: #5A5A5B !important;
+  --chat-column-base: 720px !important;
+  --chat-column-max: clamp(888px, 50vw, 1200px) !important;
+  --z-subtask-modal: 10000 !important;
+  --z-above-subtask-modal: 10001 !important;
+  --react-pdf-text-layer: 1 !important;
+  --highlight-bg-color: rgba(180, 0, 170, 1) !important;
+  --highlight-selected-bg-color: rgba(0, 100, 0, 1) !important;
+  --react-pdf-annotation-layer: 1 !important;
+  --annotation-unfocused-field-background: url("data:image/svg+xml;charset=UTF-8,<svg width='1px' height='1px' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' style='fill:rgba(0, 54, 255, 0.13);'/></svg>") !important;
+  --input-focus-border-color: Highlight !important;
+  --input-focus-outline: 1px solid Canvas !important;
+  --input-unfocused-border-color: transparent !important;
+  --input-disabled-border-color: transparent !important;
+  --input-hover-border-color: black !important;
+  --link-outline: none !important;
+  --color-bg: #faf9fc !important;
+  --color-navbar-bg: #f9f9fb !important;
+  --color-navbar-fg: #131920 !important;
+  --color-navbar-divider: rgba(0, 0, 0, .12) !important;
+  --color-leftnav-bg: #ffffff !important;
+  --color-bg-chat-view: #f9f9fb !important;
+  --color-bg-secondary: #ffffff !important;
+  --color-bg-tertiary: #f9fafb !important;
+  --color-bg-hover: #f3f4f6 !important;
+  --color-surface: #f9fafb !important;
+  --color-surface-hover: #f3f4f6 !important;
+  --color-surface-active: #e5e7eb !important;
+  --color-border: rgba(0, 0, 0, .12) !important;
+  --color-border-light: rgba(0, 0, 0, .06) !important;
+  --color-border-strong: #d1d5db !important;
+  --background-toggle-off-default: rgba(255, 255, 255, 0) !important;
+  --color-primary: #4200db !important;
+  --color-primary-dark: #35009e !important;
+  --color-primary-light: #8575ff !important;
+  --color-primary-bg: #e8e6ff !important;
+  --color-primary-hover-border: #35009e !important;
+  --color-nav-icon-active: #4200db !important;
+  --color-nav-hover-border: #4200db !important;
+  --color-primary-alpha-3: color-mix(in srgb, #4200db 3%, transparent) !important;
+  --color-primary-alpha-5: color-mix(in srgb, #4200db 5%, transparent) !important;
+  --color-primary-alpha-8: color-mix(in srgb, #4200db 8%, transparent) !important;
+  --color-primary-alpha-12: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-primary-alpha-15: color-mix(in srgb, #4200db 15%, transparent) !important;
+  --color-primary-alpha-20: color-mix(in srgb, #4200db 20%, transparent) !important;
+  --color-primary-alpha-25: color-mix(in srgb, #4200db 25%, transparent) !important;
+  --color-primary-alpha-30: color-mix(in srgb, #4200db 30%, transparent) !important;
+  --color-primary-alpha-40: color-mix(in srgb, #4200db 40%, transparent) !important;
+  --color-primary-alpha-50: color-mix(in srgb, #4200db 50%, transparent) !important;
+  --color-primary-alpha-60: color-mix(in srgb, #4200db 60%, transparent) !important;
+  --color-primary-subtle: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-primary-border: color-mix(in srgb, #4200db 30%, transparent) !important;
+  --color-focus-ring: #4200db !important;
+  --color-sidebar-hover: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-sidebar-hover-solid: color-mix(in srgb, #4200db 12%, #faf9fc) !important;
+  --block-selection-outline-offset: 2px !important;
+  --color-accent: #4200db !important;
+  --color-accent-foreground: #4200db !important;
+  --color-accent-dark: #35009e !important;
+  --color-accent-light: #e8e6ff !important;
+  --color-accent-inverse: #ffffff !important;
+  --color-link: #4200db !important;
+  --color-brand-ai-gradient-start: #6842ff !important;
+  --color-brand-ai-gradient-mid: #d600ba !important;
+  --color-brand-ai-gradient-end: #ff4b14 !important;
+  --color-brand-kiro: #9147ff !important;
+  --color-primary-gradient-end: #e8e6ff !important;
+  --color-primary-bg-solid: #e8e6ff !important;
+  --color-user-bubble: #F3F3F7 !important;
+  --color-user-bubble-text: #131920 !important;
+  --color-text: #131920 !important;
+  --color-text-secondary: #5e5e5e !important;
+  --color-text-tertiary: #656871 !important;
+  --color-text-muted: #656871 !important;
+  --color-text-on-primary: #ffffff !important;
+  --color-success: #00802f !important;
+  --color-success-dark: #00471e !important;
+  --color-success-light: #d9ffd6 !important;
+  --color-success-hover: #005c26 !important;
+  --color-success-bg: #e6f5eb !important;
+  --color-success-border: #b3d9bf !important;
+  --color-success-foreground: #00802f !important;
+  --color-success-dark-foreground: #00471e !important;
+  --color-success-text: #00471e !important;
+  --color-error: #db0000 !important;
+  --color-error-dark: #700000 !important;
+  --color-error-light: #ffe0e0 !important;
+  --color-error-hover: #ffe0e0 !important;
+  --color-error-bg: #fceaea !important;
+  --color-error-border: #f2cccc !important;
+  --color-error-active-border: #db0000 !important;
+  --color-error-foreground: #db0000 !important;
+  --color-error-dark-foreground: #700000 !important;
+  --color-error-inverse: #ffffff !important;
+  --color-error-text: #700000 !important;
+  --color-warning: #f2b100 !important;
+  --color-warning-dark: #573a00 !important;
+  --color-warning-light: #fffbbd !important;
+  --color-warning-hover: #db9200 !important;
+  --color-warning-bg: #fef7e6 !important;
+  --color-warning-border: #f9dfa3 !important;
+  --color-warning-foreground: #f2b100 !important;
+  --color-warning-dark-foreground: #573a00 !important;
+  --color-warning-inverse: #573a00 !important;
+  --color-surface-warning: #fffbbd !important;
+  --color-text-warning: #573a00 !important;
+  --color-info: #006ce0 !important;
+  --color-info-dark: #002a66 !important;
+  --color-info-light: #d1f1ff !important;
+  --color-info-hover: #003b8f !important;
+  --color-info-bg: #ebf3fc !important;
+  --color-info-border: #b3d1f0 !important;
+  --color-info-foreground: #006ce0 !important;
+  --color-info-dark-foreground: #002a66 !important;
+  --color-info-inverse: #ffffff !important;
+  --color-overlay: rgba(0, 0, 0, .5) !important;
+  --color-shadow: rgba(0, 0, 0, .08) !important;
+  --color-hover: rgba(0, 0, 0, .05) !important;
+  --color-tooltip-bg: rgba(0, 0, 0, .85) !important;
+  --color-tooltip-text: #ffffff !important;
+  --color-voice-purple: #8575ff !important;
+  --color-voice-purple-dark: #4200db !important;
+  --color-voice-purple-light: #8575ff !important;
+  --color-voice-red: #db0000 !important;
+  --color-voice-red-dark: #700000 !important;
+  --color-voice-amber: #f2b100 !important;
+  --color-voice-purple-glow: rgba(66, 0, 219, .4) !important;
+  --color-voice-red-glow: rgba(219, 0, 0, .4) !important;
+  --font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  --font-mono: "SF Mono", "Monaco", "Menlo", "Consolas", monospace !important;
+  --text-2xs: .5625rem !important;
+  --text-xs: .625rem !important;
+  --text-sm: .6875rem !important;
+  --text-base: .75rem !important;
+  --text-md: .8125rem !important;
+  --text-lg: .875rem !important;
+  --text-xl: 1rem !important;
+  --text-2xl: 1.125rem !important;
+  --text-3xl: 1.25rem !important;
+  --text-4xl: 1.5rem !important;
+  --text-5xl: 2rem !important;
+  --spacing-1: calc(.25rem * 1) !important;
+  --spacing-1-5: calc(.25rem * 1.5) !important;
+  --spacing-2: calc(.25rem * 2) !important;
+  --spacing-3: calc(.25rem * 3) !important;
+  --spacing-4: calc(.25rem * 4) !important;
+  --spacing-5: calc(.25rem * 5) !important;
+  --spacing-6: calc(.25rem * 6) !important;
+  --spacing-7: calc(.25rem * 7) !important;
+  --spacing-8: calc(.25rem * 8) !important;
+  --spacing-9: calc(.25rem * 9) !important;
+  --spacing-10: calc(.25rem * 10) !important;
+  --border-radius-rounded-lg: 8px !important;
+  --radius-sm: 6px !important;
+  --radius-md: 10px !important;
+  --radius-card: 12px !important;
+  --radius-lg: 16px !important;
+  --radius-pill: 8px !important;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .05) !important;
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, .08) !important;
+  --shadow-lg: 0 4px 16px 4px rgba(0, 0, 0, .16), 0 2px 6px 1px rgba(0, 0, 0, .16) !important;
+  --color-success-bg-solid: #d9ffd6 !important;
+  --color-error-bg-solid: #ffe0e0 !important;
+  --color-error-border-solid: #ffe0e0 !important;
+  --color-warning-bg-solid: #fffbbd !important;
+  --color-warning-text: #573a00 !important;
+  --color-info-bg-solid: #d1f1ff !important;
+  --color-info-bg-solid-alt: #d1f1ff !important;
+  --color-info-text: #002a66 !important;
+  --color-info-text-alt: #002a66 !important;
+  --color-emerald: #10b981 !important;
+  --color-teal: #4ecdc4 !important;
+  --color-code-bg: #F3F3F7 !important;
+  --color-code-header-bg: #f1f3f5 !important;
+  --color-code-text: #24292e !important;
+  --color-code-border: #e1e4e8 !important;
+  --color-code-muted: #6a737d !important;
+  --color-inline-code-bg: #F3F3F7 !important;
+  --color-inline-code-text: #24292e !important;
+  --color-inline-code-border: #e1e4e8 !important;
+  --color-scrollbar-thumb: #d1d5db !important;
+  --color-scrollbar-track: transparent !important;
+  --qs-data-cat-01: #4338CA !important;
+  --qs-data-cat-02: #D97706 !important;
+  --qs-data-cat-03: #0891B2 !important;
+  --qs-data-cat-04: #8B5CF6 !important;
+  --qs-data-cat-05: #15803D !important;
+  --qs-data-cat-06: #0C4A6E !important;
+  --qs-data-cat-07: #D946EF !important;
+  --qs-data-cat-08: #65A30D !important;
+  --qs-data-cat-09: #1D4ED8 !important;
+  --qs-data-cat-10: #831843 !important;
+  --qs-data-cat-11: #C2410C !important;
+  --qs-data-cat-12: #115E59 !important;
+  --qs-data-cat-other: #737373 !important;
+  --qs-content: #fff !important;
+  --qs-main: #f9f9fb !important;
+  --qs-primary-foreground: #131920 !important;
+  --qs-secondary-foreground: #656871 !important;
+  --qs-tertiary-foreground: #656871 !important;
+  --qs-placeholder-foreground: #656871 !important;
+  --qs-divider: #dedee3 !important;
+  --qs-default-border: #8c8c94 !important;
+  --qs-neutral-soft: #b4b4bb !important;
+  --qs-neutral-gray-50: #f9fafb !important;
+  --qs-tertiary-background: #f9fafb !important;
+  --qs-action-hover: #f3f3f7 !important;
+  --qs-primary-default: #4200db !important;
+  --qs-primary-dark: #35009e !important;
+  --qs-primary-medium: #8575ff !important;
+  --qs-primary-light: #e8e6ff !important;
+  --qs-primary-inverse: #fff !important;
+  --qs-success-default: #00802f !important;
+  --qs-success-dark: #00471e !important;
+  --qs-success-light: #d9ffd6 !important;
+  --qs-error-default: #db0000 !important;
+  --qs-error-dark: #700000 !important;
+  --qs-warning-default: #f2b100 !important;
+  --qs-warning-dark: #573a00 !important;
+  --qs-warning-light: #fffbbd !important;
+  --qs-info-default: #006ce0 !important;
+  --qs-info-dark: #002a66 !important;
+  --safe-top: 0.0px !important;
+  --safe-bottom: 0.0px !important;
+  --safe-left: 0.0px !important;
+  --safe-right: 0.0px !important;
+  --qs-action-active: #e8e6ff !important;
+  --qs-action-active-hover: #b2a8ff !important;
+  --qs-action-disabled: #f3f3f7 !important;
+  --qs-active-border: #4200db !important;
+  --qs-application-navbar: #4200db !important;
+  --qs-application-navbar-dark: #35009e !important;
+  --qs-application-navbar-foreground: #fff !important;
+  --qs-application-navbar-light: #e8e6ff !important;
+  --qs-automation-dark: #660052 !important;
+  --qs-automation-default: #d600ba !important;
+  --qs-automation-light: #ffe0fb !important;
+  --qs-automation-medium: #b3008f !important;
+  --qs-automation-soft: #ff94f1 !important;
+  --qs-avatar-blue-bg: #d1f1ff !important;
+  --qs-avatar-blue-fg: #002a66 !important;
+  --qs-avatar-fuchsia-bg: #fce6ff !important;
+  --qs-avatar-fuchsia-fg: #590066 !important;
+  --qs-avatar-green-bg: #d9ffd6 !important;
+  --qs-avatar-green-fg: #00471e !important;
+  --qs-avatar-neutral-bg: #dedee3 !important;
+  --qs-avatar-neutral-fg: #131920 !important;
+  --qs-avatar-orange-bg: #ffe0d6 !important;
+  --qs-avatar-orange-fg: #661800 !important;
+  --qs-avatar-pink-bg: #ffe0fb !important;
+  --qs-avatar-pink-fg: #660052 !important;
+  --qs-avatar-primary-bg: #e8e6ff !important;
+  --qs-avatar-primary-fg: #35009e !important;
+  --qs-avatar-red-bg: #ffe0e0 !important;
+  --qs-avatar-red-fg: #700000 !important;
+  --qs-avatar-violet-bg: #f2e5ff !important;
+  --qs-avatar-violet-fg: #45008a !important;
+  --qs-avatar-yellow-bg: #fffbbd !important;
+  --qs-avatar-yellow-fg: #573a00 !important;
+  --qs-blue-100: #e2ebff !important;
+  --qs-blue-1000: #060d27 !important;
+  --qs-blue-200: #c2d5ff !important;
+  --qs-blue-300: #9fbdff !important;
+  --qs-blue-400: #7ea0fc !important;
+  --qs-blue-50: #fafbff !important;
+  --qs-blue-500: #517df6 !important;
+  --qs-blue-600: #2d5fe8 !important;
+  --qs-blue-700: #1d3cb9 !important;
+  --qs-blue-800: #162c85 !important;
+  --qs-blue-900: #102165 !important;
+  --qs-blue-950: #0b1746 !important;
+  --qs-brand: #fff !important;
+  --qs-brand-foreground: #131920 !important;
+  --qs-brand-navbar: #131920 !important;
+  --qs-brand-navbar-dark: #000 !important;
+  --qs-brand-navbar-foreground: #fff !important;
+  --qs-brand-navbar-light: #dedee3 !important;
+  --qs-coachmark: #006ce0 !important;
+  --qs-connection-dark: #661800 !important;
+  --qs-connection-default: #db3300 !important;
+  --qs-connection-light: #ffe0d6 !important;
+  --qs-connection-soft: #ff997a !important;
+  --qs-content-inverse: #333843 !important;
+  --qs-content-inverse-active: #131920 !important;
+  --qs-contrast-foreground: #131920 !important;
+  --qs-control-selected-bg: #4200db !important;
+  --qs-control-selected-hover-bg: #35009e !important;
+  --qs-darkpurple1-100: #eee1ef !important;
+  --qs-darkpurple1-1000: #130b14 !important;
+  --qs-darkpurple1-200: #dcc0dd !important;
+  --qs-darkpurple1-300: #c99ecc !important;
+  --qs-darkpurple1-400: #b57ab8 !important;
+  --qs-darkpurple1-50: #f8f2f8 !important;
+  --qs-darkpurple1-500: #97529b !important;
+  --qs-darkpurple1-600: #754078 !important;
+  --qs-darkpurple1-700: #542e57 !important;
+  --qs-darkpurple1-800: #472749 !important;
+  --qs-darkpurple1-900: #341c35 !important;
+  --qs-darkpurple1-950: #241325 !important;
+  --qs-darkpurple2-100: #f1e3fc !important;
+  --qs-darkpurple2-1000: #1b042f !important;
+  --qs-darkpurple2-200: #e7d0fb !important;
+  --qs-darkpurple2-300: #d6b0f8 !important;
+  --qs-darkpurple2-400: #be81f3 !important;
+  --qs-darkpurple2-50: #f8f1fe !important;
+  --qs-darkpurple2-500: #a652ef !important;
+  --qs-darkpurple2-600: #8e24eb !important;
+  --qs-darkpurple2-700: #7413c9 !important;
+  --qs-darkpurple2-800: #580e98 !important;
+  --qs-darkpurple2-900: #36095d !important;
+  --qs-darkpurple2-950: #260642 !important;
+  --qs-data-categorical-01: #4338ca !important;
+  --qs-data-categorical-02: #d97706 !important;
+  --qs-data-categorical-03: #0891b2 !important;
+  --qs-data-categorical-04: #8b5cf6 !important;
+  --qs-data-categorical-05: #15803d !important;
+  --qs-data-categorical-06: #0c4a6e !important;
+  --qs-data-categorical-07: #d946ef !important;
+  --qs-data-categorical-08: #65a30d !important;
+  --qs-data-categorical-09: #1d4ed8 !important;
+  --qs-data-categorical-10: #831843 !important;
+  --qs-data-categorical-11: #c2410c !important;
+  --qs-data-categorical-12: #115e59 !important;
+  --qs-data-categorical-other: #737373 !important;
+  --qs-data-divergent-negative: #ea580c !important;
+  --qs-data-divergent-positive: #4f46e5 !important;
+  --qs-data-divergent-red-green-negative: #dc2626 !important;
+  --qs-data-divergent-red-green-positive: #16a34a !important;
+  --qs-data-missing: #d4d4d4 !important;
+  --qs-data-sentiment-neutral: #737373 !important;
+  --qs-data-sentiment-warning: #9e6900 !important;
+  --qs-data-sequential-duochromatic-high: #1e1b4b !important;
+  --qs-data-sequential-duochromatic-low: #8b5cf6 !important;
+  --qs-data-sequential-monochromatic-high: #4f46e5 !important;
+  --qs-default-badge: #b4b4bb !important;
+  --qs-default-badge-dot: #656871 !important;
+  --qs-dimension: #4200db !important;
+  --qs-dimension-experimental: #4200db !important;
+  --qs-dimension-experimental-foreground: #4200db !important;
+  --qs-dimension-foreground: #fff !important;
+  --qs-disabled: #8c8c94 !important;
+  --qs-disabled-border: #dedee3 !important;
+  --qs-disabled-foreground: #b4b4bb !important;
+  --qs-divider-light: #f3f3f7 !important;
+  --qs-error-active-border: #db0000 !important;
+  --qs-error-border: #ffe0e0 !important;
+  --qs-error-foreground: #db0000 !important;
+  --qs-error-inverse: #fff !important;
+  --qs-error-light: #ffe0e0 !important;
+  --qs-error-medium: #900 !important;
+  --qs-error-soft: #ff9e9e !important;
+  --qs-focus-offset: 1px !important;
+  --qs-font-base-letter-spacing: .15px !important;
+  --qs-font-display: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --qs-font-family: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --qs-font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --qs-gradient-automation-light-stop: #ffe0fb !important;
+  --qs-gradient-automation-medium-stop: #b3008f !important;
+  --qs-gradient-automation-stop: #d600ba !important;
+  --qs-gradient-connection-light-stop: #ffe0d6 !important;
+  --qs-gradient-connection-stop: #db3300 !important;
+  --qs-gradient-insight-light-stop: #fce6ff !important;
+  --qs-gradient-insight-stop: #a000b8 !important;
+  --qs-gradient-visualization-light-stop: #f2e5ff !important;
+  --qs-gradient-visualization-stop: #7300e5 !important;
+  --qs-green-100: #ccffd8 !important;
+  --qs-green-1000: #001409 !important;
+  --qs-green-200: #a9efba !important;
+  --qs-green-300: #84d39a !important;
+  --qs-green-400: #71c68c !important;
+  --qs-green-50: #f0fff3 !important;
+  --qs-green-500: #5bbe7a !important;
+  --qs-green-600: #3c955a !important;
+  --qs-green-700: #227340 !important;
+  --qs-green-800: #00441f !important;
+  --qs-green-900: #003317 !important;
+  --qs-green-950: #002410 !important;
+  --qs-grid-gap: 16px !important;
+  --qs-grid-gap-xl: 24px !important;
+  --qs-hero-banner-button-hover: color-mix(in srgb, #fff, transparent 60%) !important;
+  --qs-hover-border: #333843 !important;
+  --qs-info-inverse: #fff !important;
+  --qs-info-light: #d1f1ff !important;
+  --qs-info-medium: #003b8f !important;
+  --qs-info-soft: #75cfff !important;
+  --qs-insight-dark: #590066 !important;
+  --qs-insight-default: #a000b8 !important;
+  --qs-insight-light: #fce6ff !important;
+  --qs-insight-soft: #f299ff !important;
+  --qs-main-foreground: #131920 !important;
+  --qs-main-secondary-foreground: #656871 !important;
+  --qs-measure: #00802f !important;
+  --qs-measure-experimental: #f2b100 !important;
+  --qs-measure-experimental-foreground: #f2b100 !important;
+  --qs-measure-foreground: #fff !important;
+  --qs-neutral-0: #fff !important;
+  --qs-neutral-100: #f5f3ef !important;
+  --qs-neutral-1000: #0b0a0a !important;
+  --qs-neutral-200: #ece9e4 !important;
+  --qs-neutral-300: #e2dfda !important;
+  --qs-neutral-400: #cdc9c1 !important;
+  --qs-neutral-50: #faf9f7 !important;
+  --qs-neutral-500: #adaaa3 !important;
+  --qs-neutral-600: #94918b !important;
+  --qs-neutral-700: #7d7a73 !important;
+  --qs-neutral-800: #5e5b56 !important;
+  --qs-neutral-900: #302f2c !important;
+  --qs-neutral-950: #151310 !important;
+  --qs-neutral-black: #000 !important;
+  --qs-neutral-dark: #333843 !important;
+  --qs-neutral-deep: #656871 !important;
+  --qs-neutral-default: #dedee3 !important;
+  --qs-neutral-light: #f3f3f7 !important;
+  --qs-neutral-lightest: #f9f9fb !important;
+  --qs-neutral-medium: #8c8c94 !important;
+  --qs-neutral-strong: #131920 !important;
+  --qs-neutral-white: #fff !important;
+  --qs-overlay: color-mix(in srgb, #131920, transparent 50%) !important;
+  --qs-popover-border: transparent !important;
+  --qs-primary-inverse-foreground: #fff !important;
+  --qs-primary-soft: #b2a8ff !important;
+  --qs-progress-active: #4200db !important;
+  --qs-red-100: #ffe4e1 !important;
+  --qs-red-1000: #240004 !important;
+  --qs-red-200: #ffc7c2 !important;
+  --qs-red-300: #ffa099 !important;
+  --qs-red-400: #eb6560 !important;
+  --qs-red-50: #fff6f5 !important;
+  --qs-red-500: #c33c38 !important;
+  --qs-red-600: #aa2b2b !important;
+  --qs-red-700: #8a0f0f !important;
+  --qs-red-800: #6e000d !important;
+  --qs-red-900: #57000a !important;
+  --qs-red-950: #3d0007 !important;
+  --qs-secondary: #dedee3 !important;
+  --qs-secondary-dark: #b4b4bb !important;
+  --qs-secondary-light: #f3f3f7 !important;
+  --qs-shadow: #00000029 !important;
+  --qs-shadow-lg: 0 4px 16px 4px #00000029, 0 2px 6px 1px #00000029 !important;
+  --qs-shadow-md: 0 0 2px 0 #00000029, 0 2px 8px 1px #00000029 !important;
+  --qs-shadow-pin-left: inset -4px 0 4px -4px #00000029 !important;
+  --qs-shadow-pin-right: inset 4px 0 4px -4px #00000029 !important;
+  --qs-shadow-sm: 0 0 2px 0 #00000029, 0 0 4px 0 #00000029 !important;
+  --qs-shadow-xl: 0 4px 8px 2px #00000029, 0 6px 20px 4px #00000029 !important;
+  --qs-spice: #ff9800 !important;
+  --qs-success-inverse: #fff !important;
+  --qs-success-medium: #005c26 !important;
+  --qs-success-soft: #aeffa8 !important;
+  --qs-tag-default: #dedee3 !important;
+  --qs-tag-soft-border: #b4b4bb !important;
+  --qs-toggle-tile-lg: calc(.25rem * 15) !important;
+  --qs-toggle-tile-md: calc(.25rem * 12) !important;
+  --qs-toggle-tile-sm: calc(.25rem * 8) !important;
+  --qs-transparent: transparent !important;
+  --qs-visualization-dark: #45008a !important;
+  --qs-visualization-default: #7300e5 !important;
+  --qs-visualization-light: #f2e5ff !important;
+  --qs-visualization-soft: #d4a8ff !important;
+  --qs-warning-experimental: #f2b100 !important;
+  --qs-warning-experimental-light: #fffbbd !important;
+  --qs-warning-experimental-light-foreground: #fffbbd !important;
+  --qs-warning-inverse: #573a00 !important;
+  --qs-warning-medium: #8a5a00 !important;
+  --qs-warning-soft: #ffed4d !important;
+  --qs-width-modal-lg: 1136px !important;
+  --qs-width-modal-md: 600px !important;
+  --qs-width-modal-sm: 384px !important;
+  --qs-yellow-100: #fff5cf !important;
+  --qs-yellow-1000: #1f1100 !important;
+  --qs-yellow-200: #ffe79e !important;
+  --qs-yellow-300: #fbd86f !important;
+  --qs-yellow-400: #facb3d !important;
+  --qs-yellow-50: #fffcf0 !important;
+  --qs-yellow-500: #e2ac36 !important;
+  --qs-yellow-600: #ca8d2b !important;
+  --qs-yellow-700: #9d672f !important;
+  --qs-yellow-800: #7a4c19 !important;
+  --qs-yellow-900: #522e00 !important;
+  --qs-yellow-950: #381f00 !important;
+  --qs-duration-reorder: .125s !important;
+  --qs-ease-reorder: ease-in-out !important;
+}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philip Agbara · Data, BI &amp; Machine Learning Engineer</title>
+<meta name="description" content="Philip Agbara: data engineer, BI engineer, machine learning engineer and data analyst with 5+ years turning multi-source data into decisions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter+Tight:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style nonce="iaSq+FTw8hqzakEt95xf4g==">
+  :root {
+    --page-bg: #121110;
+    --page-bg-2: #181715;
+    --page-line: #2C2A26;
+    --page-text: #EDE6DA;
+    --page-muted: #A39C90;
+    --page-gold: #C9973F;
+    --page-gold-soft: rgba(201,151,63,0.12);
+    --page-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --page-mono: 'IBM Plex Mono', 'SF Mono', Consolas, monospace;
+    --page-sans: 'Inter Tight', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--page-bg); color: var(--page-text); font-family: var(--page-sans); font-weight: 300; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); }
+
+  /* header */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(18,17,16,0.94); border-bottom: 1px solid var(--page-line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 72px; }
+  .logo { font-family: var(--page-serif); font-size: 21px; text-decoration: none; white-space: nowrap; }
+  .logo span { color: var(--page-gold); }
+  .tabs { display: flex; border: 1px solid var(--page-line); }
+  .tab { background: transparent; border: none; border-right: 1px solid var(--page-line); color: var(--page-muted); font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 9px 16px; cursor: pointer; transition: color .2s, background .2s; }
+  .tab:last-child { border-right: none; }
+  .tab:hover { color: var(--page-text); }
+  .tab[aria-selected="true"] { color: var(--page-gold); background: var(--page-gold-soft); outline: 1px solid var(--page-gold); outline-offset: -1px; }
+  nav.links { display: flex; gap: 28px; }
+  nav.links a { font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--page-muted); text-decoration: none; }
+  nav.links a:hover { color: var(--page-gold); }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-bottom: 1px solid var(--page-line); }
+  .hero > div { min-width: 0; }
+  .hero-left { padding: clamp(48px, 9vw, 120px) clamp(0px, 3vw, 48px) 72px 0; border-right: 1px solid var(--page-line); }
+  .eyebrow { font-family: var(--page-mono); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--page-gold); margin: 0 0 28px; }
+  h1 { font-family: var(--page-serif); font-weight: 400; font-size: clamp(56px, 9vw, 116px); line-height: 0.95; margin: 0; letter-spacing: -0.01em; }
+  h1 em { display: block; color: var(--page-gold); font-style: italic; }
+  .specialties { font-family: var(--page-serif); font-style: italic; font-size: clamp(18px, 2vw, 22px); color: var(--page-muted); margin: 26px 0 10px; }
+  .tagline { font-family: var(--page-mono); font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--page-gold); margin: 0 0 36px; }
+  .bio { max-width: 540px; font-size: 16px; color: #CFC8BC; margin: 0 0 40px; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; }
+  .btn-solid { background: var(--page-text); color: var(--page-bg); font-family: var(--page-mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; padding: 16px 30px; transition: background .2s; }
+  .btn-solid:hover { background: var(--page-gold); }
+  .btn-line { font-family: var(--page-mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--page-muted); text-decoration: none; border-bottom: 1px solid var(--page-line); padding-bottom: 4px; }
+  .btn-line:hover { color: var(--page-gold); border-color: var(--page-gold); }
+
+  .hero-right { padding: clamp(48px, 9vw, 120px) 0 72px clamp(0px, 4vw, 56px); display: flex; flex-direction: column; justify-content: center; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--page-line); }
+  .stat { padding: 34px 28px; border-right: 1px solid var(--page-line); border-bottom: 1px solid var(--page-line); min-width: 0; }
+  .stat:nth-child(2n) { border-right: none; }
+  .stat:nth-last-child(-n+2) { border-bottom: none; }
+  .stat b { display: block; font-family: var(--page-serif); font-weight: 400; font-size: clamp(38px, 4.4vw, 54px); line-height: 1; margin-bottom: 12px; }
+  .stat span { font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--page-muted); }
+  .contact-list { list-style: none; padding: 0; margin: 40px 0 0; font-family: var(--page-mono); font-size: 13px; color: var(--page-muted); }
+  .contact-list li { padding: 5px 0; overflow-wrap: anywhere; }
+  .contact-list li::before { content: '→'; color: var(--page-gold); margin-right: 14px; }
+  .contact-list a { text-decoration: none; }
+  .contact-list a:hover { color: var(--page-gold); }
+
+  /* sections */
+  section { border-bottom: 1px solid var(--page-line); padding: clamp(56px, 8vw, 104px) 0; }
+  .sec-head { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 40px; margin-bottom: 48px; }
+  h2 { font-family: var(--page-serif); font-weight: 400; font-size: clamp(34px, 4vw, 48px); line-height: 1.05; margin: 0; }
+  .sec-note { font-family: var(--page-serif); font-style: italic; font-size: 19px; color: var(--page-muted); margin: 0; max-width: 640px; }
+
+  .job { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 40px; padding: 32px 0; border-top: 1px solid var(--page-line); }
+  .job .when { font-family: var(--page-mono); font-size: 12px; letter-spacing: 0.1em; color: var(--page-gold); text-transform: uppercase; }
+  .job .where { font-family: var(--page-mono); font-size: 11px; color: var(--page-muted); letter-spacing: 0.08em; margin-top: 4px; text-transform: uppercase; }
+  .job h3 { font-family: var(--page-serif); font-weight: 500; font-size: 27px; margin: 0 0 4px; }
+  .job .org { color: var(--page-muted); font-size: 15px; margin: 0 0 12px; }
+  .job ul { margin: 0; padding-left: 18px; color: #CFC8BC; font-size: 15.5px; }
+  .job li { margin-bottom: 6px; }
+  .job li::marker { color: var(--page-gold); }
+  .job.dim { opacity: 0.45; }
+
+  .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--page-line); border-left: 1px solid var(--page-line); }
+  .project { padding: 32px; border-right: 1px solid var(--page-line); border-bottom: 1px solid var(--page-line); min-width: 0; }
+  .project .kind { font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--page-gold); }
+  .project h3 { font-family: var(--page-serif); font-weight: 500; font-size: 26px; line-height: 1.15; margin: 10px 0 10px; }
+  .project p { margin: 0 0 14px; color: #CFC8BC; font-size: 15px; }
+  .project .stack { font-family: var(--page-mono); font-size: 12px; color: var(--page-muted); }
+
+  .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--page-line); }
+  .skill-group { padding: 28px 28px 28px 0; border-bottom: 1px solid var(--page-line); min-width: 0; }
+  .skill-group h3 { font-family: var(--page-mono); font-weight: 500; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--page-gold); margin: 0 0 12px; }
+  .skill-group p { margin: 0; font-size: 15.5px; color: #CFC8BC; }
+
+  .edu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+  .edu h3 { font-family: var(--page-serif); font-weight: 500; font-size: 26px; margin: 0 0 4px; }
+  .edu p { margin: 0; color: var(--page-muted); font-size: 15px; }
+
+  .contact { text-align: left; }
+
+  /* SQL playground */
+  .pg-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .pg-preset { background: transparent; border: 1px solid var(--page-line); color: var(--page-text); font-family: var(--page-sans); font-size: 14px; padding: 9px 14px; cursor: pointer; text-align: left; transition: border-color .2s, color .2s; }
+  .pg-preset:hover, .pg-preset[aria-pressed="true"] { border-color: var(--page-gold); color: var(--page-gold); }
+  .pg { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); border: 1px solid var(--page-line); }
+  .pg-controls { padding: 24px; border-right: 1px solid var(--page-line); display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .pg-controls label { font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--page-muted); display: flex; flex-direction: column; gap: 6px; }
+  .pg-controls select { background: var(--page-bg-2); color: var(--page-text); border: 1px solid var(--page-line); font-family: var(--page-sans); font-size: 14px; letter-spacing: 0; text-transform: none; padding: 7px 8px; }
+  .pg-main { padding: 24px; min-width: 0; }
+  .pg-sql-head { display: flex; justify-content: space-between; align-items: center; font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--page-gold); margin-bottom: 8px; }
+  .pg-copy { background: transparent; border: 1px solid var(--page-line); color: var(--page-muted); font-family: var(--page-mono); font-size: 11px; padding: 4px 10px; cursor: pointer; }
+  .pg-copy:hover { color: var(--page-gold); border-color: var(--page-gold); }
+  .pg-sql { margin: 0 0 20px; padding: 16px; background: var(--page-bg-2); border: 1px solid var(--page-line); font-family: var(--page-mono); font-size: 13px; line-height: 1.6; color: var(--page-text); overflow-x: auto; white-space: pre; }
+  .pg-sql .kw { color: var(--page-gold); }
+  .pg-sql .str { color: #B9C99A; }
+  .pg-table-wrap { overflow-x: auto; }
+  .pg-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .pg-table th { text-align: left; font-family: var(--page-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--page-muted); font-weight: 500; padding: 8px 10px; border-bottom: 1px solid var(--page-line); }
+  .pg-table td { padding: 9px 10px; border-bottom: 1px solid var(--page-line); white-space: nowrap; }
+  .pg-table td.num { text-align: right; font-family: var(--page-mono); font-variant-numeric: tabular-nums; }
+  .pg-bar { display: inline-block; height: 6px; background: var(--page-gold); vertical-align: middle; margin-left: 10px; opacity: 0.8; }
+  .pg-status { font-family: var(--page-mono); font-size: 12px; color: var(--page-muted); margin: 12px 0 0; }
+  .pg-note { font-size: 13px; color: var(--page-muted); margin: 14px 0 0; }
+  .contact h2 { font-size: clamp(44px, 7vw, 88px); max-width: 900px; }
+  .contact .ctas { margin-top: 40px; }
+  footer { padding: 28px 0; font-family: var(--page-mono); font-size: 11.5px; color: var(--page-muted); letter-spacing: 0.08em; }
+
+  @media (max-width: 1080px) { nav.links { display: none; } }
+  @media (max-width: 860px) {
+    .bar { height: auto; padding: 14px 0; flex-wrap: wrap; }
+    .tabs { order: 3; width: 100%; overflow-x: auto; }
+    .tab { flex: 1 0 auto; }
+    .hero { grid-template-columns: minmax(0, 1fr); }
+    .hero-left { border-right: none; padding-right: 0; padding-bottom: 40px; }
+    .hero-right { padding: 0 0 64px; }
+    .sec-head, .job, .edu { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .projects { grid-template-columns: minmax(0, 1fr); }
+    .skills { grid-template-columns: minmax(0, 1fr); }
+    .pg { grid-template-columns: minmax(0, 1fr); }
+    .pg-controls { border-right: none; border-bottom: 1px solid var(--page-line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 480px) {
+    .stat { padding: 24px 16px; }
+    .stat span { font-size: 10px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .swap { transition: opacity .3s ease-out, transform .3s ease-out; }
+    .swap.out { opacity: 0; transform: translateY(6px); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Philip <span>Agbara</span></a>
+    <div class="tabs" role="tablist" aria-label="Choose a role">
+      <button class="tab" role="tab" data-role="de" aria-selected="true">Data Engineering</button>
+      <button class="tab" role="tab" data-role="bi" aria-selected="false">BI Engineering</button>
+      <button class="tab" role="tab" data-role="ml" aria-selected="false">Machine Learning</button>
+      <button class="tab" role="tab" data-role="da" aria-selected="false">Data Analysis</button>
+    </div>
+    <nav class="links" aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#playground">SQL demo</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <div class="hero-left">
+      <p class="eyebrow swap" id="eyebrow">Data Engineer</p>
+      <h1>Philip <em>Agbara</em></h1>
+      <p class="specialties swap" id="specialties">ETL/ELT Pipelines · Multi-TB Data Processing · CI/CD Automation · Data Quality</p>
+      <p class="tagline">Amazon · Clarksville, TN · MS Computer Science · Open to data roles · No sponsorship needed</p>
+      <p class="bio swap" id="bio">I build the pipelines that make data reliable and fast.</p>
+      <div class="ctas">
+        <a class="btn-solid" href="#projects">See my work</a>
+        <a class="btn-line" href="Philip_Agbara_Resume.pdf" download="">Download résumé</a>
+        <a class="btn-line" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="stats swap" id="stats"></div>
+      <ul class="contact-list">
+        <li>Data Engineer · BI Engineer · ML Engineer · Data Analyst</li>
+        <li><a href="https://www.linkedin.com/in/philip-agbara" target="_blank" rel="noopener">linkedin.com/in/philip-agbara</a></li>
+        <li><a href="mailto:pagbara@my.apsu.edu">pagbara@my.apsu.edu</a></li>
+        <li>U.S. permanent resident · authorized for any employer</li>
+        <li>Clarksville, TN · USA · open to remote</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="sec-head">
+      <h2>Five years of turning data into decisions</h2>
+      <p class="sec-note swap" id="expNote">Roles most relevant to data engineering are highlighted. Switch tabs above to see the work behind each role.</p>
+    </div>
+
+    <div class="job" data-roles="de bi ml da">
+      <div><div class="when">Jul 2024 – Present</div><div class="where">Clarksville, TN · On-site</div></div>
+      <div>
+        <h3>Data Analyst</h3>
+        <p class="org">Amazon · Full-time</p>
+        <ul>
+          <li>Write advanced SQL to extract, join and aggregate operational datasets, investigate performance gaps and deliver insights for business decisions.</li>
+          <li>Use Python (Pandas, NumPy) to clean large datasets, flag anomalies and run root-cause analyses on recurring operational issues.</li>
+          <li>Build automated reporting workflows with validation and reconciliation checks, plus Power BI and Tableau dashboards that track operational KPIs and surface trends and improvement opportunities to leadership.</li>
+          <li>Partner with operations, business and engineering teams to define analytical requirements and evaluate process improvements using statistical methods.</li>
+          <li>Built a reusable monthly SOX audit template and turned a root-cause finding into an AI-narrated training video for associates.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job" data-roles="bi da">
+      <div><div class="when">Feb 2024 – Present</div><div class="where">United States · Remote</div></div>
+      <div>
+        <h3>TurboTax Live Expert</h3>
+        <p class="org">Intuit · Seasonal</p>
+        <ul>
+          <li>Guide freelancers, contractors and small businesses through complex tax scenarios and tax planning.</li>
+          <li>Reconcile multi-source income reporting and prepare audit-ready documentation with compliance checks.</li>
+          <li>Calculate and plan quarterly estimated taxes.</li>
+          <li>Find and correct reporting errors to prevent IRS penalties, with real-time guidance on applying tax law.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job" data-roles="de ml">
+      <div><div class="when">May 2023 – Dec 2025</div><div class="where">Manassas, VA</div></div>
+      <div>
+        <h3>Data Engineer</h3>
+        <p class="org">MuzeData, LLC</p>
+        <ul>
+          <li>Engineered and optimized scalable data pipelines and automated ML workflows for a crypto trading platform with 12,000+ daily active users.</li>
+          <li>Designed, developed and deployed end-to-end data solutions with cross-functional engineering and product teams.</li>
+          <li>Led data cleaning, transformation and feature engineering to create high-quality, ML-ready datasets from multiple sources.</li>
+          <li>Built CI/CD pipelines with GitHub Actions and Docker, cutting deployment time by 40% and improving release reliability.</li>
+          <li>Designed ETL workflows processing millions of records daily, reducing data latency by about 35% through workflow optimization and parallel processing.</li>
+          <li>Ran A/B tests and statistical evaluations that improved model performance by about 20%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job" data-roles="de">
+      <div><div class="when">Jun 2022 – Jan 2023</div><div class="where">Manassas, VA</div></div>
+      <div>
+        <h3>Data Engineering Intern</h3>
+        <p class="org">MuzeData, LLC · Internship</p>
+        <ul>
+          <li>Worked on dimensional data modeling, ETL development and data warehousing.</li>
+          <li>Developed a data pipeline following PL/SQL best practices that produced an insight which grew a client's customer base by 40%.</li>
+          <li>Used Spark in Python to distribute processing of large streaming datasets, improving ingestion speed by 65%.</li>
+          <li>Automated ETL processes, making data easier to wrangle and cutting processing time by as much as 50%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job" data-roles="bi ml da">
+      <div><div class="when">Aug 2021 – May 2023</div><div class="where">Clarksville, TN</div></div>
+      <div>
+        <h3>Graduate Teaching Assistant</h3>
+        <p class="org">Austin Peay State University</p>
+        <ul>
+          <li>Developed ML models (Regression, Random Forest, XGBoost) that improved predictive accuracy by 30% on structured data.</li>
+          <li>Built Power BI dashboards to analyze multi-source academic datasets (100K+ records) for decision support.</li>
+          <li>Performed feature engineering and preprocessing in Python (Pandas, NumPy) and SQL on datasets of 10M+ rows.</li>
+          <li>Guided students through data science concepts, building analytical thinking and problem-solving skills.</li>
+          <li>Streamlined academic project workflows with Agile principles, improving delivery efficiency by about 25%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job" data-roles="da bi ml">
+      <div><div class="when">May 2021 – May 2023</div><div class="where">United States · Part-time</div></div>
+      <div>
+        <h3>Data Analyst</h3>
+        <p class="org">Austin Peay State University</p>
+        <ul>
+          <li>Analyzed and processed complex datasets with advanced SQL querying, visualization and BI tools.</li>
+          <li>Cleaned data for machine learning projects and worked with the data science team on ML research.</li>
+          <li>Carried out data preparation, exploratory analysis, feature engineering and selection, and model building for ML projects.</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="projects">
+    <div class="sec-head">
+      <h2>Selected work</h2>
+      <p class="sec-note">Projects across pipelines, reporting, modeling and AI tools. Amazon work is described without internal figures.</p>
+    </div>
+    <div class="projects">
+      <div class="project" data-roles="ml de">
+        <div class="kind">Machine learning · Risk</div>
+        <h3>Fraud detection system</h3>
+        <p>Predictive models that catch anomalies early and reduce financial risk before losses build up.</p>
+        <div class="stack">Python · scikit-learn · XGBoost</div>
+      </div>
+      <div class="project" data-roles="ml">
+        <div class="kind">Responsible AI</div>
+        <h3>Fair lending and AI bias frameworks</h3>
+        <p>AI-based fair lending models for underwriting and pricing disparity, plus generative-AI tools that check models for bias and regulatory alignment, usable by non-technical reviewers.</p>
+        <div class="stack">Python · SAS · Generative AI</div>
+      </div>
+      <div class="project" data-roles="de">
+        <div class="kind">Data engineering</div>
+        <h3>Mortgage analytics pipelines</h3>
+        <p>Automated ETL pipelines that process data for a mortgage analytics platform serving 12,000+ users, built to scale.</p>
+        <div class="stack">Python · SQL · Airflow · PostgreSQL</div>
+      </div>
+      <div class="project" data-roles="bi da">
+        <div class="kind">BI · Compliance</div>
+        <h3>Monthly SOX audit template</h3>
+        <p>A reusable template that gives every monthly inventory audit the same structure, rules and checklist. First used to explain over half of a month's net adjustment across five root causes.</p>
+        <div class="stack">SQL · Root-cause analysis · Word</div>
+      </div>
+      <div class="project" data-roles="da bi ml">
+        <div class="kind">AI tooling</div>
+        <h3>Research Desk</h3>
+        <p>An AI research app that plans searches, fills gaps, ranks sources by quality, fact-checks every claim and reads the user's own PDFs and Word files.</p>
+        <div class="stack">TypeScript · React · LLM tool use</div>
+      </div>
+      <div class="project" data-roles="da bi">
+        <div class="kind">Data storytelling</div>
+        <h3>AI-narrated training video</h3>
+        <p>Turned a root-cause finding about duplicate receiving into a 13-slide script and a narrated training video, so associates can spot the problem themselves.</p>
+        <div class="stack">Script writing · AI video generation</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="playground">
+    <div class="sec-head">
+      <h2>Try a query on my sample data</h2>
+      <p class="sec-note">A live SQL demo running in your browser on 480 rows of made-up shipment data. Pick a question, or build your own query below.</p>
+    </div>
+    <div class="pg-presets" id="pgPresets"></div>
+    <div class="pg">
+      <div class="pg-controls">
+        <label>Group by
+          <select id="pgGroup"><option value="carrier">carrier</option><option value="region">region</option><option value="category">category</option><option value="ship_month">ship_month</option></select>
+        </label>
+        <label>Measure
+          <select id="pgMetric">
+            <option value="damage_rate">damage rate (%)</option>
+            <option value="avg_delay">average delay (hours)</option>
+            <option value="units">total units</option>
+            <option value="shipments">number of shipments</option>
+            <option value="late_rate">late rate (%), over 24h</option>
+          </select>
+        </label>
+        <label>Category
+          <select id="pgFilter"><option value="">All</option><option>Electronics</option><option>Home</option><option>Grocery</option><option>Apparel</option></select>
+        </label>
+        <label>Sort
+          <select id="pgSort"><option value="desc">Highest first</option><option value="asc">Lowest first</option></select>
+        </label>
+        <label>Rows
+          <select id="pgLimit"><option value="5">5</option><option value="10" selected="">10</option><option value="0">All</option></select>
+        </label>
+      </div>
+      <div class="pg-main">
+        <div class="pg-sql-head"><span>SQL</span><button class="pg-copy" id="pgCopy" type="button">Copy</button></div>
+        <pre class="pg-sql" id="pgSql" aria-label="Generated SQL"></pre>
+        <div class="pg-table-wrap"><table class="pg-table" id="pgTable"></table></div>
+        <p class="pg-status" id="pgStatus"></p>
+      </div>
+    </div>
+    <p class="pg-note">Data is invented for this demo. It isn't from any employer.</p>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <h2>Tools I work in every day</h2>
+      <p class="sec-note">From raw ingestion to the dashboard a leader opens in the morning.</p>
+    </div>
+    <div class="skills">
+      <div class="skill-group"><h3>Languages</h3><p>Python, SQL, Java, SAS, R</p></div>
+      <div class="skill-group"><h3>Data &amp; pipelines</h3><p>Apache Airflow, Spark, PostgreSQL, SQL Server, Redshift, PL/SQL, dimensional modeling, data warehousing, multi-TB processing</p></div>
+      <div class="skill-group"><h3>BI &amp; analytics</h3><p>Power BI, Tableau, QuickSight, Excel, Alteryx</p></div>
+      <div class="skill-group"><h3>Machine learning</h3><p>TensorFlow, scikit-learn, XGBoost, Random Forest, regression, A/B testing</p></div>
+      <div class="skill-group"><h3>Engineering practice</h3><p>Git, GitHub Actions, Docker, CI/CD, unit and integration testing, code review</p></div>
+      <div class="skill-group"><h3>Ways of working</h3><p>Agile/Scrum, JIRA, Confluence, stakeholder communication, PMP principles</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="sec-head"><h2>Education</h2></div>
+    <div class="edu">
+      <div><h3>MS, Computer Science &amp; Quantitative Methods</h3><p>Austin Peay State University · GPA 3.9 · 2023</p></div>
+      <div><h3>BS, Mathematics / Statistics</h3><p>Federal University of Agriculture, Makurdi · 2011</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Have messy data and a decision to make? Let's talk.</h2>
+    <div class="ctas">
+      <a class="btn-solid" href="mailto:pagbara@my.apsu.edu">Email me</a>
+      <a class="btn-line" href="https://www.linkedin.com/in/philip-agbara" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn-line" href="Philip_Agbara_Resume.pdf" download="">Download résumé</a>
+    </div>
+  </section>
+
+  <footer>© 2027 Philip Agbara · Clarksville, TN</footer>
+</main>
+
+<script>
+  var ROLES = {
+    de: {
+      eyebrow: 'Data Engineer',
+      specialties: 'ETL/ELT Pipelines · Multi-TB Data Processing · CI/CD Automation · Data Quality',
+      bio: 'I build the pipelines that make data reliable and fast. At Muzedata I designed automated, ML-driven ETL pipelines that processed multi-terabyte data from a crypto trading platform with 12,000+ daily active users, and cut data latency by about 35%. I built CI/CD pipelines with Git, Docker and GitHub Actions that reduced deployment time by 40%, with validation and reconciliation checks in every workflow. Today at Amazon I write advanced SQL in Redshift to join and reconcile high-volume operational data.',
+      stats: [['Multi-TB', 'Data processed in production'], ['35%', 'Lower data latency'], ['40%', 'Faster deployments with CI/CD'], ['12,000+', 'Daily users served by my pipelines']],
+      note: 'Roles most relevant to data engineering are highlighted.'
+    },
+    bi: {
+      eyebrow: 'Business Intelligence Engineer',
+      specialties: 'Executive Reporting · Self-Service Dashboards · Advanced SQL · Data Storytelling',
+      bio: 'I turn raw data into reporting leaders actually use. At Amazon I write advanced SQL in Redshift and produce the daily, weekly and inventory-adjustment reporting site leadership runs on, with miss bridges, reconciliation call-outs and actions that each have an owner and a due date. At Austin Peay I built Power BI dashboards on 100K+ records that replaced manual reporting for decision support. I lead with a plain-language story and let the data back it up.',
+      stats: [['5+', 'Years in BI, analytics and data'], ['Daily', 'Leadership reporting owned at Amazon'], ['100K+', 'Records behind automated dashboards'], ['25%', 'Faster delivery with Agile workflows']],
+      note: 'Roles most relevant to BI engineering are highlighted.'
+    },
+    ml: {
+      eyebrow: 'Machine Learning Engineer',
+      specialties: 'Predictive Modeling · Feature Engineering · A/B Testing · Responsible AI',
+      bio: 'I build models that hold up in production and stand up to scrutiny. I have trained Regression, Random Forest and XGBoost models on datasets of 10M+ rows that improved predictive accuracy by 30%, and validated a ~20% model improvement with A/B testing. I have built fraud detection systems, AI-based fair lending models and generative-AI frameworks that check models for bias. An MS in Computer Science and Quantitative Methods and a BS in Mathematics and Statistics help me pick the right method, not just the popular one.',
+      stats: [['30%', 'Higher predictive accuracy'], ['20%', 'Model gain validated by A/B testing'], ['10M+', 'Rows engineered into features'], ['3.9', 'GPA, MS Computer Science']],
+      note: 'Roles most relevant to machine learning are highlighted.'
+    },
+    da: {
+      eyebrow: 'Data Analyst',
+      specialties: 'Root-Cause Analysis · SQL & Python · KPI Tracking · Clear Recommendations',
+      bio: 'I find the real reason behind a number and make it easy for people to act on. At Amazon I use advanced SQL and Python to trace high-volume inventory issues to their root cause, down to the individual order, pallet and process step, and turn that into reporting with clear owners and next steps. Before that, at Austin Peay, I analyzed complex datasets with SQL and BI tools and prepared data for machine learning research.',
+      stats: [['5+', 'Years turning data into decisions'], ['100K+', 'Event records cleaned and analyzed'], ['50%+', 'Of a monthly loss explained in one audit'], ['5', 'Root causes found, each with an action']],
+      note: 'Roles most relevant to data analysis are highlighted.'
+    }
+  };
+
+  var tabs = document.querySelectorAll('.tab');
+  var swaps = document.querySelectorAll('.swap');
+
+  function render(key) {
+    var r = ROLES[key];
+    document.getElementById('eyebrow').textContent = r.eyebrow;
+    document.getElementById('specialties').textContent = r.specialties;
+    document.getElementById('bio').textContent = r.bio;
+    document.getElementById('expNote').textContent = r.note + ' Switch tabs above to see the work behind each role.';
+    document.getElementById('stats').innerHTML = r.stats.map(function (s) {
+      return '<div class="stat"><b>' + s[0] + '</b><span>' + s[1] + '</span></div>';
+    }).join('');
+    document.querySelectorAll('[data-roles]').forEach(function (el) {
+      el.classList.toggle('dim', el.dataset.roles.split(' ').indexOf(key) === -1);
+    });
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.role === key ? 'true' : 'false'); });
+    document.title = 'Philip Agbara · ' + r.eyebrow;
+    try {
+      if (history.replaceState && location.protocol !== 'about:') history.replaceState(null, '', '#' + key);
+    } catch (e) { /* address bar updates are blocked in sandboxed previews */ }
+  }
+
+  function switchTo(key) {
+    swaps.forEach(function (el) { el.classList.add('out'); });
+    setTimeout(function () {
+      render(key);
+      swaps.forEach(function (el) { el.classList.remove('out'); });
+    }, 180);
+  }
+
+  tabs.forEach(function (t) { t.addEventListener('click', function () { switchTo(t.dataset.role); }); });
+
+  var start = '';
+  try { start = (location.hash || '').replace('#', ''); } catch (e) { start = ''; }
+  render(ROLES[start] ? start : 'de');
+
+  /* ---------- SQL playground (made-up data) ---------- */
+  (function () {
+    var seed = 11;
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    function pick(a) { return a[Math.floor(rnd() * a.length)]; }
+    var carriers = { 'Carrier A': [0.012, 9], 'Carrier B': [0.031, 16], 'Carrier C': [0.019, 22], 'Carrier D': [0.045, 12] };
+    var regions = { 'South': 1.0, 'Midwest': 1.15, 'West': 1.3, 'Northeast': 0.9 };
+    var cats = { 'Electronics': 1.6, 'Home': 1.1, 'Grocery': 0.7, 'Apparel': 0.8 };
+    var months = ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06'];
+    var DATA = [];
+    for (var i = 0; i < 480; i++) {
+      var c = pick(Object.keys(carriers)), r = pick(Object.keys(regions)), k = pick(Object.keys(cats)), m = pick(months);
+      var units = 20 + Math.floor(rnd() * 380);
+      var damaged = Math.round(units * carriers[c][0] * cats[k] * (0.5 + rnd()));
+      var delay = Math.round(carriers[c][1] * regions[r] * (0.3 + rnd() * 1.5) * 10) / 10;
+      DATA.push({ carrier: c, region: r, category: k, ship_month: m, units: units, damaged_units: damaged, delay_hours: delay });
+    }
+
+    var METRICS = {
+      damage_rate: { label: 'damage_rate_pct', sql: 'ROUND(100.0 * SUM(damaged_units) / SUM(units), 2)', fn: function (g) { var u = 0, d = 0; g.forEach(function (x) { u += x.units; d += x.damaged_units; }); return u ? Math.round(10000 * d / u) / 100 : 0; } },
+      avg_delay: { label: 'avg_delay_hours', sql: 'ROUND(AVG(delay_hours), 1)', fn: function (g) { var s = 0; g.forEach(function (x) { s += x.delay_hours; }); return Math.round(10 * s / g.length) / 10; } },
+      units: { label: 'total_units', sql: 'SUM(units)', fn: function (g) { var s = 0; g.forEach(function (x) { s += x.units; }); return s; } },
+      shipments: { label: 'shipments', sql: 'COUNT(*)', fn: function (g) { return g.length; } },
+      late_rate: { label: 'late_rate_pct', sql: 'ROUND(100.0 * SUM(CASE WHEN delay_hours > 24 THEN 1 ELSE 0 END) / COUNT(*), 1)', fn: function (g) { var n = 0; g.forEach(function (x) { if (x.delay_hours > 24) n++; }); return Math.round(1000 * n / g.length) / 10; } }
+    };
+
+    var PRESETS = [
+      { q: 'Which carrier damages the most freight?', s: { g: 'carrier', m: 'damage_rate', f: '', o: 'desc', l: '10' } },
+      { q: 'Where are shipments slowest?', s: { g: 'region', m: 'avg_delay', f: '', o: 'desc', l: '10' } },
+      { q: 'How is electronics damage trending by month?', s: { g: 'ship_month', m: 'damage_rate', f: 'Electronics', o: 'asc', l: '0' } },
+      { q: 'Which carrier is late most often?', s: { g: 'carrier', m: 'late_rate', f: '', o: 'desc', l: '10' } },
+      { q: 'Which category ships the most units?', s: { g: 'category', m: 'units', f: '', o: 'desc', l: '5' } }
+    ];
+
+    var el = function (id) { return document.getElementById(id); };
+    var g = el('pgGroup'), m = el('pgMetric'), f = el('pgFilter'), o = el('pgSort'), l = el('pgLimit');
+    if (!g) return;
+    var nf = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+    var lastSql = '';
+
+    function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function highlight(sql) {
+      return esc(sql)
+        .replace(/'[^']*'/g, function (x) { return '<span class="str">' + x + '</span>'; })
+        .replace(/\b(SELECT|FROM|WHERE|GROUP BY|ORDER BY|LIMIT|AS|AND|ROUND|SUM|AVG|COUNT|CASE|WHEN|THEN|ELSE|END|DESC|ASC)\b/g, '<span class="kw">$1</span>');
+    }
+
+    function run() {
+      var t0 = performance.now();
+      var metric = METRICS[m.value], dim = g.value, cat = f.value, dir = o.value, lim = Number(l.value);
+      var sql = 'SELECT ' + dim + ',\n       ' + metric.sql + ' AS ' + metric.label + '\nFROM   shipments' +
+        (cat ? "\nWHERE  category = '" + cat + "'" : '') +
+        '\nGROUP BY ' + dim + '\nORDER BY ' + metric.label + ' ' + dir.toUpperCase() + (lim ? '\nLIMIT  ' + lim : '') + ';';
+      lastSql = sql;
+      el('pgSql').innerHTML = highlight(sql);
+
+      var rows = DATA.filter(function (x) { return !cat || x.category === cat; });
+      var groups = {};
+      rows.forEach(function (x) { (groups[x[dim]] = groups[x[dim]] || []).push(x); });
+      var out = Object.keys(groups).map(function (key) { return { key: key, val: metric.fn(groups[key]) }; });
+      out.sort(function (a, b) { return dir === 'asc' ? a.val - b.val : b.val - a.val; });
+      var total = out.length;
+      if (lim) out = out.slice(0, lim);
+      var max = Math.max.apply(null, out.map(function (x) { return x.val; }).concat([0]));
+
+      el('pgTable').innerHTML = '<thead><tr><th>' + esc(dim) + '</th><th style="text-align:right">' + esc(metric.label) + '</th><th aria-hidden="true"></th></tr></thead><tbody>' +
+        out.map(function (x) {
+          var w = max ? Math.max(2, Math.round(160 * x.val / max)) : 0;
+          return '<tr><td>' + esc(x.key) + '</td><td class="num">' + nf.format(x.val) + '</td><td><span class="pg-bar" style="width:' + w + 'px"></span></td></tr>';
+        }).join('') + '</tbody>';
+      el('pgStatus').textContent = 'Ran on ' + nf.format(rows.length) + ' rows in ' + Math.max(1, Math.round(performance.now() - t0)) + ' ms · ' + out.length + ' of ' + total + ' groups shown';
+    }
+
+    var presetBox = el('pgPresets');
+    PRESETS.forEach(function (p, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pg-preset'; b.textContent = p.q; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        g.value = p.s.g; m.value = p.s.m; f.value = p.s.f; o.value = p.s.o; l.value = p.s.l;
+        presetBox.querySelectorAll('.pg-preset').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        run();
+      });
+      presetBox.appendChild(b);
+    });
+    [g, m, f, o, l].forEach(function (s) {
+      s.addEventListener('change', function () {
+        presetBox.querySelectorAll('.pg-preset').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        run();
+      });
+    });
+    el('pgCopy').addEventListener('click', function () {
+      var btn = el('pgCopy');
+      try {
+        navigator.clipboard.writeText(lastSql).then(function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1500); },
+          function () { btn.textContent = 'Select to copy'; });
+      } catch (e) { btn.textContent = 'Select to copy'; }
+    });
+    var p0 = PRESETS[0].s; g.value = p0.g; m.value = p0.m; f.value = p0.f; o.value = p0.o; l.value = p0.l;
+    run();
+  })();
+</script>
+
+
+</body></html>
